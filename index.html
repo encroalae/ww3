@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="درس تفاعلي حول الحرب العالمية الثانية لطلاب السنة الثالثة إعدادي بالمغرب">
+    <title>الحرب العالمية الثانية | درس تفاعلي</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Progress Bar -->
+    <div id="progress-bar"></div>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-content">
+            <div class="nav-brand">⚔️ الحرب العالمية الثانية</div>
+            <ul class="nav-links">
+                <li><a href="#intro">المقدمة</a></li>
+                <li><a href="#causes">الأسباب</a></li>
+                <li><a href="#hitler">هتلر وألمانيا</a></li>
+                <li><a href="#events">الأحداث</a></li>
+                <li><a href="#nations">الدول</a></li>
+                <li><a href="#results">النتائج</a></li>
+                <li><a href="#quiz">الاختبار</a></li>
+            </ul>
+            <div class="nav-controls">
+                <button class="nav-btn" id="theme-toggle" title="الوضع الليلي">🌙</button>
+                <button class="nav-btn" id="sound-toggle" title="الصوت">🔇</button>
+                <button class="mobile-menu-btn" id="mobile-menu-btn">☰</button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ==================== HERO ==================== -->
+    <section class="hero lesson-page active" id="intro">
+        <div class="hero-particles"></div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="hero-badge">📚 السنة الثالثة إعدادي — مادة التاريخ</span>
+            <h1><span>الحرب العالمية</span> الثانية</h1>
+            <p class="hero-subtitle">أكبر صراع مسلح في تاريخ البشرية شارك فيه أكثر من 70 دولة وأودى بحياة الملايين</p>
+            <div class="hero-date">
+                <span class="year">1939</span>
+                <span class="separator"></span>
+                <span class="year">1945</span>
+            </div>
+
+            <!-- Hero Next Button -->
+            <div class="page-nav-container">
+                <button class="btn-next">ابدأ الدرس الآن ←</button>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <span>مرّر لاستكشاف الدرس</span>
+            <div class="arrow"></div>
+        </div>
+    </section>
+
+    <!-- ==================== CAUSES ==================== -->
+    <section id="causes" class="lesson-page">
+        <div class="section">
+            <div class="section-header fade-up">
+                <span class="section-icon">📜</span>
+                <h2>أسباب الحرب</h2>
+                <p>عدة عوامل تراكمت لتشعل فتيل أكبر حرب في التاريخ</p>
+            </div>
+
+            <!-- New Image Integration: ww2image11.jpg -->
+            <div class="causes-banner fade-up"
+                style="margin-bottom: 3rem; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-lg);">
+                <img src="ww2image11.jpg" alt="أسباب الحرب العالمية الثانية"
+                    style="width: 100%; height: 350px; object-fit: cover; display: block;">
+            </div>
+
+            <div class="causes-grid">
+                <div class="card cause-card fade-up" style="transition-delay: 0.1s" data-audio="معاهدة-فرساي.mp3">
+                    <button class="audio-play-btn" title="استمع">🔊</button>
+                    <span class="cause-number">1</span>
+                    <span class="cause-icon">📋</span>
+                    <h3>معاهدة فرساي (1919)</h3>
+                    <p>فرضت شروطًا قاسية على ألمانيا بعد الحرب العالمية الأولى، شملت تعويضات مالية ضخمة وتقليص الجيش
+                        واقتطاع أراضٍ، مما ولّد شعورًا عامًا بالإذلال والرغبة في الانتقام.</p>
+                </div>
+
+                <div class="card cause-card fade-up" style="transition-delay: 0.2s"
+                    data-audio="صعود-لأنضمة -الديكتاتورية.mp3">
+                    <button class="audio-play-btn" title="استمع">🔊</button>
+                    <span class="cause-number">2</span>
+                    <span class="cause-icon">👤</span>
+                    <h3>صعود الأنظمة الديكتاتورية</h3>
+                    <p>وصل أدولف هتلر إلى السلطة في ألمانيا عام 1933 وموسوليني في إيطاليا، وتبنّوا أيديولوجيات توسعية
+                        عنصرية هددت السلام العالمي.</p>
+                </div>
+
+                <div class="card cause-card fade-up" style="transition-delay: 0.3s"
+                    data-audio="لأزمة-لأقتصادية-العالمية-1929.mp3">
+                    <button class="audio-play-btn" title="استمع">🔊</button>
+                    <span class="cause-number">3</span>
+                    <span class="cause-icon">📉</span>
+                    <h3>الأزمة الاقتصادية العالمية (1929)</h3>
+                    <p>أدى الكساد الكبير إلى انهيار اقتصادي عالمي، ارتفاع البطالة، وانتشار الفقر، مما سهّل صعود الأنظمة
+                        المتطرفة التي وعدت بالرخاء.</p>
+                </div>
+
+                <div class="card cause-card fade-up" style="transition-delay: 0.4s"
+                    data-audio="التوسع.لألماني.النازي.mp3">
+                    <button class="audio-play-btn" title="استمع">🔊</button>
+                    <span class="cause-number">4</span>
+                    <span class="cause-icon">🗺️</span>
+                    <h3>التوسع الألماني النازي</h3>
+                    <p>ضمّت ألمانيا النمسا عام 1938 ثم احتلت تشيكوسلوفاكيا، وتجاهلت سياسة المهادنة التي اتبعتها بريطانيا
+                        وفرنسا حتى غزو بولندا عام 1939.</p>
+                </div>
+            </div>
+
+            <!-- Page Nav -->
+            <div class="page-nav-container fade-up">
+                <button class="btn-prev">→ السابق</button>
+                <button class="btn-next">التالي: هتلر وألمانيا ←</button>
+            </div>
+        </div>
+    </section>
+
+    <section id="hitler" class="lesson-page" style="background:var(--bg-secondary)">
+        <div class="section">
+            <div class="section-header fade-up">
+                <span class="section-icon">🇩🇪</span>
+                <h2>هتلر وألمانيا النازية</h2>
+                <p>الرجل الذي قاد ألمانيا والعالم إلى أكبر كارثة في التاريخ</p>
+            </div>
+
+            <!-- Hitler Profile Card -->
+            <div class="hitler-profile card fade-up" data-audio="ادولف.هتلر.mp3">
+                <button class="audio-play-btn" title="استمع">🔊</button>
+                <div class="hitler-avatar">
+                    <img src="ad.jpg" alt="أدولف هتلر" class="hitler-img" loading="lazy">
+                    <h3>أدولف هتلر</h3>
+                    <p class="hitler-years">1889 – 1945</p>
+                    <p class="hitler-title">فوهرر ألمانيا النازية</p>
+                </div>
+                <div class="hitler-bio">
+                    <p>وُلد <strong>أدولف هتلر</strong> في 20
+                        أبريل 1889 في مدينة براوناو النمساوية. كان رسامًا فاشلًا قبل أن ينخرط في السياسة بعد الحرب
+                        العالمية الأولى. انضم إلى حزب العمال الألماني الصغير وحوّله إلى <strong>الحزب
+                            النازي</strong>
+                        (حزب العمال الألماني الاشتراكي الوطني).</p>
+                    <p>استغل هتلر الأزمة الاقتصادية وشعور الألمان بالإهانة بعد
+                        معاهدة فرساي، فوعد بإعادة مجد ألمانيا. وصل إلى السلطة ديمقراطيًا عام <strong>1933</strong>
+                        كمستشار، ثم حوّل النظام إلى <strong>ديكتاتورية شمولية</strong> وأعلن نفسه «الفوهرر» (القائد
+                        الأعلى).</p>
+                </div>
+            </div>
+
+            <!-- WW2 Image Gallery -->
+            <div class="ww2-gallery fade-up">
+                <div class="gallery-item">
+                    <img src="a2.jpg" alt="هتلر يلقي خطاباً" loading="lazy">
+                    <span class="gallery-caption">هتلر يلقي خطاباً أمام الجماهير</span>
+                </div>
+                <div class="gallery-item">
+                    <img src="ww2image3.jpg" alt="الحرب العالمية الثانية" loading="lazy">
+                    <span class="gallery-caption">صورة من أرشيف الحرب العالمية</span>
+                </div>
+                <div class="gallery-item">
+                    <img src="a2s.jpg" alt="هتلر في زي عسكري" loading="lazy">
+                    <span class="gallery-caption">هتلر في الزي العسكري الرسمي</span>
+                </div>
+            </div>
+
+            <!-- Hitler Timeline -->
+            <h3 class="fade-up" style="text-align:center;font-size:1.3rem;font-weight:800;margin-bottom:2rem">📅
+                مسار
+                هتلر نحو السلطة والحرب</h3>
+            <div class="hitler-timeline">
+                <div class="h-timeline-item card fade-right" style="transition-delay:0.1s">
+                    <span class="timeline-year">1919</span>
+                    <h4>الانضمام للحزب</h4>
+                    <p>انضم هتلر إلى حزب العمال الألماني كعضو رقم 555، وسرعان ما أصبح خطيبًا بارزًا بفضل قدرته على
+                        التأثير في الجماهير.</p>
+                </div>
+                <div class="h-timeline-item card fade-left" style="transition-delay:0.2s">
+                    <span class="timeline-year">1923</span>
+                    <h4>انقلاب بير هول (ميونخ)</h4>
+                    <p>حاول هتلر الاستيلاء على السلطة بالقوة في ميونخ لكنه فشل وسُجن. ألّف في السجن كتابه الشهير
+                        «كفاحي»
+                        (Mein Kampf) الذي حدّد فيه أفكاره العنصرية وخططه التوسعية.</p>
+                </div>
+                <div class="h-timeline-item card fade-right" style="transition-delay:0.3s">
+                    <span class="timeline-year">1933</span>
+                    <h4>الوصول إلى السلطة</h4>
+                    <p>عُيّن هتلر مستشارًا لألمانيا في 30 يناير 1933. أحرق الرايخستاغ (البرلمان) واستغل الحادث
+                        لإلغاء
+                        الحريات المدنية وحظر الأحزاب المعارضة.</p>
+                </div>
+                <div class="h-timeline-item card fade-left" style="transition-delay:0.4s">
+                    <span class="timeline-year">1935</span>
+                    <h4>قوانين نورمبرغ العنصرية</h4>
+                    <p>أصدر هتلر قوانين نورمبرغ التي جرّدت اليهود من حقوق المواطنة وفرضت عليهم قيودًا صارمة، مما
+                        مهّد
+                        الطريق لحملات الاضطهاد والإبادة المنظمة (الهولوكوست).</p>
+                </div>
+                <div class="h-timeline-item card fade-right" style="transition-delay:0.5s">
+                    <span class="timeline-year">1936</span>
+                    <h4>إعادة تسليح ألمانيا</h4>
+                    <p>أعاد هتلر تسليح ألمانيا بشكل مكثف متحديًا معاهدة فرساي. أعاد احتلال منطقة الراين المنزوعة
+                        السلاح
+                        ووقّع تحالفات مع إيطاليا واليابان (محور روما-برلين-طوكيو).</p>
+                </div>
+                <div class="h-timeline-item card fade-left" style="transition-delay:0.6s">
+                    <span class="timeline-year">1938</span>
+                    <h4>ضم النمسا وتشيكوسلوفاكيا</h4>
+                    <p>نفّذ هتلر «الأنشلوس» (ضم النمسا) في مارس 1938، ثم ضمّ إقليم السوديت التشيكي بموافقة بريطانيا
+                        وفرنسا في مؤتمر ميونخ، قبل أن يحتل كل تشيكوسلوفاكيا.</p>
+                </div>
+                <div class="h-timeline-item card fade-right" style="transition-delay:0.7s">
+                    <span class="timeline-year">1939</span>
+                    <h4>غزو بولندا وبداية الحرب</h4>
+                    <p>وقّع هتلر ميثاق عدم اعتداء مع ستالين (الاتحاد السوفيتي) ثم غزا بولندا في 1 سبتمبر 1939 مشعلًا
+                        الحرب العالمية الثانية.</p>
+                </div>
+                <div class="h-timeline-item card fade-left" style="transition-delay:0.8s">
+                    <span class="timeline-year">1945</span>
+                    <h4>سقوط الرايخ الثالث</h4>
+                    <p>مع تقدم الحلفاء والسوفيت نحو برلين، انتحر هتلر في مخبئه تحت الأرض في 30 أبريل 1945. استسلمت
+                        ألمانيا بدون قيد أو شرط بعد أيام قليلة.</p>
+                </div>
+            </div>
+
+            <!-- Ideology Cards -->
+            <h3 class="fade-up" style="text-align:center;font-size:1.3rem;font-weight:800;margin:3rem 0 2rem">⚠️
+                أيديولوجية النازية</h3>
+            <div class="causes-grid">
+                <div class="card cause-card fade-up"
+                    style="transition-delay:0.1s;border-right:4px solid var(--accent-red)"
+                    data-audio="العنصرية.و.التفوق.العرقي.mp3">
+                    <button class="audio-play-btn" title="استمع">🔊</button>
+                    <span class="cause-icon">🏴</span>
+                    <h3>العنصرية والتفوق العرقي</h3>
+                    <p>ادّعى النازيون أن «العرق الآري» متفوق على باقي الأعراق، واستخدموا هذه الفكرة لتبرير اضطهاد
+                        اليهود
+                        والغجر والسلاف وذوي الاحتياجات الخاصة.</p>
+                </div>
+                <div class="card cause-card fade-up"
+                    style="transition-delay:0.2s;border-right:4px solid var(--accent-red)"
+                    data-audio="الدعاية.والسيطرة.علا.لأعلام.mp3">
+                    <button class="audio-play-btn" title="استمع">🔊</button>
+                    <span class="cause-icon">📢</span>
+                    <h3>الدعاية والسيطرة على الإعلام</h3>
+                    <p>أدار جوزيف غوبلز وزارة الدعاية النازية. سيطر النظام على الصحافة والراديو والسينما لنشر أفكاره
+                        وتمجيد هتلر وتشويه صورة الأعداء.</p>
+                </div>
+                <div class="card cause-card fade-up"
+                    style="transition-delay:0.3s;border-right:4px solid var(--accent-red)"
+                    data-audio="المجال.الحيوي.mp3">
+                    <button class="audio-play-btn" title="استمع">🔊</button>
+                    <span class="cause-icon">⚔️</span>
+                    <h3>المجال الحيوي (Lebensraum)</h3>
+                    <p>اعتقد هتلر أن ألمانيا بحاجة لمساحة أوسع لشعبها. استخدم مفهوم «المجال الحيوي» لتبرير غزو
+                        أوروبا
+                        الشرقية والاتحاد السوفيتي.</p>
+                </div>
+                <div class="card cause-card fade-up"
+                    style="transition-delay:0.4s;border-right:4px solid var(--accent-red)" data-audio="الهولوكوست.mp3">
+                    <button class="audio-play-btn" title="استمع">🔊</button>
+                    <span class="cause-icon">💀</span>
+                    <h3>الهولوكوست</h3>
+                    <p>ارتكب النظام النازي إبادة جماعية منظمة راح ضحيتها حوالي 6 ملايين يهودي وملايين آخرين في
+                        معسكرات
+                        الاعتقال والإبادة، وهي من أبشع الجرائم في التاريخ.</p>
+                </div>
+            </div>
+
+            <!-- German Military Machine -->
+            <h3 class="fade-up" style="text-align:center;font-size:1.3rem;font-weight:800;margin:3rem 0 2rem">🛡️
+                الآلة
+                العسكرية الألمانية</h3>
+            <div class="results-grid">
+                <div class="card result-card fade-up" style="transition-delay:0.1s">
+                    <span class="result-icon">⚡</span>
+                    <h3>الحرب الخاطفة (Blitzkrieg)</h3>
+                    <p>تكتيك عسكري ألماني يعتمد على الهجوم السريع والمفاجئ باستخدام الدبابات والطائرات معًا لاختراق
+                        خطوط
+                        العدو قبل أن يتمكن من تنظيم دفاعه.</p>
+                </div>
+                <div class="card result-card fade-up" style="transition-delay:0.2s">
+                    <span class="result-icon">✈️</span>
+                    <h3>سلاح الجو (لوفتفافه)</h3>
+                    <p>بنى هتلر قوة جوية قوية (لوفتفافه) بقيادة هيرمان غورينغ. لعبت دورًا حاسمًا في الانتصارات
+                        الأولى
+                        لكنها فشلت في معركة بريطانيا الجوية عام 1940.</p>
+                </div>
+                <div class="card result-card fade-up" style="transition-delay:0.3s">
+                    <span class="result-icon">🔱</span>
+                    <h3>غواصات يو-بوت (U-Boot)</h3>
+                    <p>استخدمت ألمانيا أسطولًا ضخمًا من الغواصات لمهاجمة سفن الإمداد البريطانية والأمريكية في المحيط
+                        الأطلسي، فيما عُرف بـ«معركة الأطلسي».</p>
+                </div>
+                <div class="card result-card fade-up" style="transition-delay:0.4s">
+                    <span class="result-icon">🚀</span>
+                    <h3>صواريخ V-2</h3>
+                    <p>طوّرت ألمانيا أول صاروخ باليستي في التاريخ (V-2) واستخدمته لقصف لندن وأنتويرب. كان هذا السلاح
+                        سابقًا لعصره وأصبح أساسًا لبرامج الفضاء لاحقًا.</p>
+                </div>
+            </div>
+
+            <!-- Key Stats -->
+            <div class="stats-bar" style="margin-top:2rem">
+                <div class="stat-item scale-in">
+                    <span class="stat-number" data-target="18" data-suffix=" مليون">0</span>
+                    <span class="stat-label">حجم الجيش الألماني (إجمالي)</span>
+                </div>
+                <div class="stat-item scale-in" style="transition-delay:0.1s">
+                    <span class="stat-number" data-target="6" data-suffix=" مليون">0</span>
+                    <span class="stat-label">ضحايا الهولوكوست من اليهود</span>
+                </div>
+                <div class="stat-item scale-in" style="transition-delay:0.2s">
+                    <span class="stat-number" data-target="12" data-suffix=" سنة">0</span>
+                    <span class="stat-label">مدة حكم هتلر (1933-1945)</span>
+                </div>
+            </div>
+            <div class="page-nav-container fade-up">
+                <button class="btn-prev">→ السابق</button>
+                <button class="btn-next">التالي: أحداث الحرب ←</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== EVENTS TIMELINE ==================== -->
+    <section id="events" class="lesson-page">
+        <div class="section">
+            <div class="section-header fade-up">
+                <span class="section-icon">⏳</span>
+                <h2>أهم الأحداث</h2>
+                <p>تسلسل زمني لأبرز المحطات التي غيّرت مجرى الحرب</p>
+            </div>
+
+            <!-- WW2 Events Image Banner -->
+            <div class="events-banner fade-up">
+                <img src="ww2image11.jpg" alt="إنزال النورماند" loading="lazy">
+                <div class="banner-overlay">
+                    <span>صور من الحرب العالمية الثانية</span>
+                </div>
+            </div>
+
+            <div class="timeline">
+                <!-- 1: Poland -->
+                <div class="timeline-item fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">سبتمبر 1939</span>
+                        <h3>🇵🇱 غزو بولندا</h3>
+                        <p>في الأول من سبتمبر 1939، اجتاحت القوات الألمانية بولندا مستخدمةً تكتيك «الحرب الخاطفة»
+                            (Blitzkrieg). أعلنت بريطانيا وفرنسا الحرب على ألمانيا بعد يومين، وبذلك اندلعت الحرب العالمية
+                            الثانية رسميًا.</p>
+                    </div>
+                </div>
+
+                <!-- 2: France -->
+                <div class="timeline-item fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">يونيو 1940</span>
+                        <h3>🇫🇷 معركة فرنسا</h3>
+                        <p>تجاوزت القوات الألمانية خط ماجينو الدفاعي عبر بلجيكا وهولندا، وسقطت باريس في يونيو 1940.
+                            استسلمت فرنسا خلال ستة أسابيع فقط، وبدأ عهد الاحتلال النازي.</p>
+                    </div>
+                </div>
+
+                <!-- 3: Barbarossa -->
+                <div class="timeline-item fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">يونيو 1941</span>
+                        <h3>🇷🇺 عملية بارباروسا</h3>
+                        <p>شنّت ألمانيا هجومًا ضخمًا على الاتحاد السوفيتي بأكثر من 3 ملايين جندي. كان الهدف هو السيطرة
+                            السريعة، لكن المقاومة السوفيتية والشتاء القارس أوقفا التقدم الألماني.</p>
+                    </div>
+                </div>
+
+                <!-- 4: Pearl Harbor -->
+                <div class="timeline-item fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">ديسمبر 1941</span>
+                        <h3>🇺🇸 هجوم بيرل هاربر</h3>
+                        <p>هاجمت اليابان القاعدة البحرية الأمريكية في هاواي دون إنذار مسبق، مما دفع الولايات المتحدة
+                            للدخول في الحرب. غيّر هذا الحدث موازين القوى بشكل حاسم.</p>
+                    </div>
+                </div>
+
+                <!-- 5: Normandy -->
+                <div class="timeline-item fade-right">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">يونيو 1944</span>
+                        <h3>🏖️ إنزال النورماندي (يوم D)</h3>
+                        <p>نفّذ الحلفاء أكبر عملية إنزال بحري في التاريخ على سواحل نورماندي الفرنسية. شارك أكثر من
+                            150,000 جندي في اليوم الأول، وبدأ تحرير أوروبا الغربية من الاحتلال النازي.</p>
+                    </div>
+                </div>
+
+                <!-- 6: Berlin Falls -->
+                <div class="timeline-item fade-left">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <span class="timeline-year">مايو 1945</span>
+                        <h3>🏴 سقوط برلين</h3>
+                        <p>حاصرت القوات السوفيتية العاصمة الألمانية برلين. انتحر هتلر في 30 أبريل، واستسلمت ألمانيا في 8
+                            مايو 1945 فيما عُرف بـ«يوم النصر في أوروبا».</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Page Nav -->
+            <div class="page-nav-container fade-up">
+                <button class="btn-prev">→ السابق</button>
+                <button class="btn-next">التالي: الدول المشاركة ←</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== NATIONS ==================== -->
+    <section id="nations" class="lesson-page">
+        <div class="section">
+            <div class="section-header fade-up">
+                <span class="section-icon">🌍</span>
+                <h2>الدول المشاركة</h2>
+                <p>انقسم العالم بين معسكرين رئيسيين خلال الحرب</p>
+            </div>
+
+            <!-- New Image Integration: ww2image2.jpg -->
+            <div class="nations-banner fade-up"
+                style="margin-bottom: 3rem; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-lg);">
+                <img src="ww2image2.jpg" alt="خريطة الحرب العالمية"
+                    style="width: 100%; height: 300px; object-fit: cover; display: block;">
+            </div>
+
+            <div class="nations-container">
+                <div class="nation-group allies scale-in" style="transition-delay:0.1s">
+                    <h3>🛡️ دول الحلفاء</h3>
+                    <div class="flags-grid">
+                        <div class="flag-item"><span class="flag-emoji">🇬🇧</span><span>بريطانيا</span></div>
+                        <div class="flag-item"><span class="flag-emoji">🇫🇷</span><span>فرنسا</span></div>
+                        <div class="flag-item"><span class="flag-emoji">🇺🇸</span><span>الولايات المتحدة</span></div>
+                        <div class="flag-item"><span class="flag-emoji">🇷🇺</span><span>الاتحاد السوفيتي</span></div>
+                        <div class="flag-item"><span class="flag-emoji">🇨🇳</span><span>الصين</span></div>
+                    </div>
+                </div>
+
+                <div class="nation-group axis scale-in" style="transition-delay:0.3s">
+                    <h3>⚔️ دول المحور</h3>
+                    <div class="flags-grid">
+                        <div class="flag-item"><span class="flag-emoji">🇩🇪</span><span>ألمانيا</span></div>
+                        <div class="flag-item"><span class="flag-emoji">🇮🇹</span><span>إيطاليا</span></div>
+                        <div class="flag-item"><span class="flag-emoji">🇯🇵</span><span>اليابان</span></div>
+                    </div>
+                </div>
+            </div>
+            <div class="page-nav-container fade-up">
+                <button class="btn-prev">→ السابق</button>
+                <button class="btn-next">التالي: نتائج الحرب ←</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== RESULTS ==================== -->
+    <section id="results" class="lesson-page">
+        <div class="section">
+            <div class="section-header fade-up">
+                <span class="section-icon">📊</span>
+                <h2>نتائج الحرب</h2>
+                <p>خلّفت الحرب العالمية الثانية آثارًا عميقة غيّرت وجه العالم</p>
+            </div>
+
+            <!-- New Image Integration: ww2image4.jpg -->
+            <div class="results-banner fade-up"
+                style="margin-bottom: 3rem; border-radius: 20px; overflow: hidden; box-shadow: var(--shadow-lg);">
+                <img src="ww2image4.jpg" alt="نتائج الحرب"
+                    style="width: 100%; height: 350px; object-fit: cover; display: block;">
+            </div>
+
+            <div class="results-grid">
+                <div class="card result-card fade-up" style="transition-delay:0.1s">
+                    <span class="result-icon">💔</span>
+                    <h3>الخسائر البشرية</h3>
+                    <p>تسببت الحرب في مقتل ما بين 70 و85 مليون شخص، بما فيهم المدنيون والعسكريون، وهي أكثر الحروب دموية
+                        في التاريخ.</p>
+                </div>
+                <div class="card result-card fade-up" style="transition-delay:0.2s">
+                    <span class="result-icon">🏛️</span>
+                    <h3>تأسيس الأمم المتحدة</h3>
+                    <p>في عام 1945 تأسست منظمة الأمم المتحدة لتحلّ محل عصبة الأمم، بهدف الحفاظ على السلام الدولي ومنع
+                        نشوب حروب جديدة.</p>
+                </div>
+                <div class="card result-card fade-up" style="transition-delay:0.3s">
+                    <span class="result-icon">❄️</span>
+                    <h3>بداية الحرب الباردة</h3>
+                    <p>انقسم العالم إلى معسكرين: الغربي بقيادة الولايات المتحدة، والشرقي بقيادة الاتحاد السوفيتي. استمر
+                        هذا الصراع حتى عام 1991.</p>
+                </div>
+                <div class="card result-card fade-up" style="transition-delay:0.4s">
+                    <span class="result-icon">🗺️</span>
+                    <h3>تغيّر خريطة العالم</h3>
+                    <p>أُعيد رسم حدود دول كثيرة، قُسّمت ألمانيا إلى شرقية وغربية، وبدأت حركات الاستقلال في المستعمرات
+                        الأفريقية والآسيوية.</p>
+                </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="stats-bar">
+                <div class="stat-item scale-in">
+                    <span class="stat-number" data-target="75" data-suffix=" مليون">0</span>
+                    <span class="stat-label">عدد الضحايا التقريبي</span>
+                </div>
+                <div class="stat-item scale-in" style="transition-delay:0.1s">
+                    <span class="stat-number" data-target="70" data-suffix="+">0</span>
+                    <span class="stat-label">دولة مشاركة</span>
+                </div>
+                <div class="stat-item scale-in" style="transition-delay:0.2s">
+                    <span class="stat-number" data-target="6" data-suffix=" سنوات">0</span>
+                    <span class="stat-label">مدة الحرب</span>
+                </div>
+                <div class="stat-item scale-in" style="transition-delay:0.3s">
+                    <span class="stat-number" data-target="1945">0</span>
+                    <span class="stat-label">سنة تأسيس الأمم المتحدة</span>
+                </div>
+            </div>
+
+            <!-- Animated Chart -->
+            <div class="chart-container fade-up" style="margin-top:3rem">
+                <h3 style="text-align:center;margin-bottom:1.5rem;font-weight:700">الخسائر البشرية حسب الدول (بالملايين)
+                </h3>
+                <div class="chart-bar-row">
+                    <span class="chart-label">الاتحاد السوفيتي</span>
+                    <div class="chart-bar-bg">
+                        <div class="chart-bar-fill" data-width="100%"></div>
+                    </div>
+                    <span class="chart-value">27 مليون</span>
+                </div>
+                <div class="chart-bar-row">
+                    <span class="chart-label">الصين</span>
+                    <div class="chart-bar-bg">
+                        <div class="chart-bar-fill" data-width="74%"></div>
+                    </div>
+                    <span class="chart-value">20 مليون</span>
+                </div>
+                <div class="chart-bar-row">
+                    <span class="chart-label">ألمانيا</span>
+                    <div class="chart-bar-bg">
+                        <div class="chart-bar-fill" data-width="30%"></div>
+                    </div>
+                    <span class="chart-value">8 مليون</span>
+                </div>
+                <div class="chart-bar-row">
+                    <span class="chart-label">بولندا</span>
+                    <div class="chart-bar-bg">
+                        <div class="chart-bar-fill" data-width="22%"></div>
+                    </div>
+                    <span class="chart-value">6 مليون</span>
+                </div>
+                <div class="chart-bar-row">
+                    <span class="chart-label">اليابان</span>
+                    <div class="chart-bar-bg">
+                        <div class="chart-bar-fill" data-width="11%"></div>
+                    </div>
+                    <span class="chart-value">3 مليون</span>
+                </div>
+            </div>
+
+            <!-- Page Nav -->
+            <div class="page-nav-container fade-up">
+                <button class="btn-prev">→ السابق</button>
+                <button class="btn-next">انتقل للاختبار النهائي ←</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== QUIZ ==================== -->
+    <section id="quiz" class="quiz-section lesson-page">
+        <div class="quiz-container">
+            <div class="section-header fade-up">
+                <span class="section-icon">🎓</span>
+                <h2>اختبر معلوماتك</h2>
+                <p>أجب عن الأسئلة التالية سؤالًا بسؤال لتختبر فهمك للدرس</p>
+            </div>
+
+            <div id="quiz-card" class="quiz-card fade-up">
+                <div class="quiz-progress-bar">
+                    <div class="quiz-progress-fill" id="quiz-progress-fill"></div>
+                </div>
+                <div class="quiz-counter" id="quiz-counter"></div>
+                <div id="quiz-body" class="quiz-body"></div>
+                <div class="quiz-nav">
+                    <button class="quiz-nav-btn" id="quiz-prev">→ السابق</button>
+                    <button class="quiz-nav-btn next" id="quiz-next">التالي ←</button>
+                    <button class="quiz-nav-btn submit" id="quiz-final-submit">✅ عرض النتيجة</button>
+                </div>
+            </div>
+
+            <div id="quiz-result" class="quiz-result" style="display:none"></div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <p>بواسطة opxl</p>
+        <p style="margin-top:0.5rem"> ثانوية أبي سليم العياشي الإعدادية-الريش-
+            &copy; 2026</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
